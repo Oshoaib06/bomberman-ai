@@ -1,0 +1,5 @@
+kind,algorithm,games,catch_rate,kill_rate,avg_ticks_to_catch,avg_nodes_per_decision,avg_ms_per_decision,stuck_total,stuck_per_game
+sprinter,Greedy Best-First,50,1.0,0.0,58.28,1.6963562753036436,0.0221693657219973,0,0.0
+hunter,A*,50,1.0,0.0,60.52,14.859884836852208,0.08291362763915543,0,0.0
+strategist,Expectimax,50,1.0,0.0,82.6,179.63246268656715,4.440246268656717,0,0.0
+minimax,Minimax a-b,50,1.0,0.0,66.56,68.63581314878893,2.33414446366782,0,0.0
